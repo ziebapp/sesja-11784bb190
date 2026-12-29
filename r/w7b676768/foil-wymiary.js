@@ -1,0 +1,1 @@
+export const KSZTALT={nos:.54,ogon:-.46,pol:.24,gr:.0325,maszt:.8,przod:.3,osMasztu:-.26,stopa:.26};
