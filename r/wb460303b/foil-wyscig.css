@@ -1,0 +1,13 @@
+
+.wyscig #teksty>div>#foilM{position:relative;min-height:48px;padding:7px 13px 7px 51px;text-align:left}
+.wyscig:not(.wf-tabela) #teksty>div>#foilM:not([hidden]){display:block!important}.wyscig #teksty>div>#foilM[hidden],.wyscig :is(#predkosc,#mapka){display:none}      
+#foilM .wf-znak{position:absolute;left:8px;top:7px;width:34px;height:34px}.wyscig #foilM span{display:block}.wyscig #foilM>:is(b,span){line-height:1.25!important}.wyscig #teksty>div>#foilM{max-width:none;width:max-content}.wyscig #foilM span{white-space:nowrap;font-variant-numeric:tabular-nums}
+.telefon.wyscig #teksty>div>#foilM{position:fixed;left:var(--l);top:calc(var(--g) + 64px)}
+@media (orientation:landscape){.telefon.wyscig #teksty>div>#foilM{top:calc(var(--g) + 56px)}}
+.wyscig :is(#nazwy,#nauka,#fazosy,#radio,.d-patrz){visibility:hidden}
+#wyscigT{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(560px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;padding:36px var(--margines) var(--margines);border-radius:var(--rog-duzy);background:var(--szklo);-webkit-backdrop-filter:var(--rozmycie);backdrop-filter:var(--rozmycie);pointer-events:auto}.bez-szkla #wyscigT{background:var(--szklo-pelne);-webkit-backdrop-filter:none;backdrop-filter:none}
+#wyscigT .wf-znak{flex:none;width:22px;height:22px}#wyscigT td>span{gap:8px}#wyscigT td small{font-size:var(--t-podpis);font-weight:400;opacity:.6}#wyscigT td{white-space:nowrap;font-variant-numeric:tabular-nums}#wyscigT :is(th,td):nth-child(3){display:table-cell}
+body.wyniki.wf-tabela #teksty{display:flex}body.wf-tabela #teksty>div>:not(#misja){display:none!important}body.wf-tabela .podpis{visibility:hidden}body.wf-tabela #teksty{z-index:2}body.wf-tabela .foil,body.wf-tabela #foil{visibility:hidden}
+@media (max-width:480px){#wyscigT{padding:26px 18px 18px}#wyscigT h2{margin-bottom:14px}#wyscigT td>span{gap:6px}#wyscigT td .av{width:22px;height:22px}}
+@media (max-height:480px){#wyscigT{padding:18px 24px 14px}#wyscigT h2{margin-bottom:8px;font-size:var(--t-graj)}#wyscigT td{height:29px}#wyscigT p{margin-top:8px}#wyscigT p span{order:0;flex:1 1 100%;margin-bottom:0}#wyscigT p button{flex:1 1 0;min-height:44px}#wyscigT p{flex-wrap:wrap}#wyscigT p .koniec{order:1}#wyscigT p .glowny{order:2}}
+@media (max-height:480px){body.wf-tabela #teksty>div>#misja{position:fixed;left:50%;top:10px;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 150px)}body.wf-tabela #hud:has(#misja:not([hidden])) #wyscigT{top:auto;bottom:10px;transform:translateX(-50%);max-height:calc(100dvh - 88px)}}      
