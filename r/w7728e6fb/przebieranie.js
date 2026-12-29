@@ -1,0 +1,1 @@
+import{naFoilu as e}from"./stan.js";const r=new Set(["ground","manual","grind","powerslide","wallride"]);export function przebieranie(){let n=null,l=0;return{zeruj(){n=null},jest:()=>!!n,krok(o,t){const u=e(o);return null===n&&(n=u,l=0),"foil"===o.mode?(n=!0,l=0):n&&r.has(o.mode)&&8!==o.surface?(l+=t,l>2&&(n=!1)):u&&(l=0),n}}}
